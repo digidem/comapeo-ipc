@@ -24,11 +24,6 @@
     }
   },
   "devEngines": {
-    "packageManager": {
-      "name": "npm",
-      "version": "^12.2.3",
-      "onFail": "warn"
-    },
     "runtime": {
       "name": "node",
       "version": ">=24",
