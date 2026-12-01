@@ -23,8 +23,12 @@
       "default": "./dist/errors.js"
     }
   },
-  "engines": {
-    "node": ">=18.17.1"
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=24",
+      "onFail": "warn"
+    }
   },
   "scripts": {
     "build": "tsc -p tsconfig.npm.json",
