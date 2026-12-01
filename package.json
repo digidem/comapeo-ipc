@@ -80,5 +80,8 @@
     "p-defer": "^4.0.1",
     "prettier": "^3.8.4",
     "typescript": "5.9.3"
+  },
+  "overrides": {
+    "better-sqlite3": "13.0.3"
   }
 }
